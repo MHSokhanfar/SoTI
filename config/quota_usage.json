@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-16",
+  "usage": {
+    "virustotal": {
+      "used": 214,
+      "limit": 500,
+      "exhausted": false,
+      "exhaustedReason": null,
+      "upstreamRemaining": null,
+      "lastUpdatedAt": "2026-11-16T13:44:52Z"
+    },
+    "abuseipdb": {
+      "used": 123,
+      "limit": 1000,
+      "exhausted": false,
+      "exhaustedReason": null,
+      "upstreamRemaining": 845,
+      "lastUpdatedAt": "2026-11-16T13:44:51Z"
+    },
+    "alienvault": {
+      "used": 199,
+      "limit": 10000,
+      "exhausted": false,
+      "exhaustedReason": null,
+      "upstreamRemaining": null,
+      "lastUpdatedAt": "2026-11-16T13:44:53Z"
+    },
+    "shodan": {
+      "used": 1,
+      "limit": 100,
+      "exhausted": false,
+      "exhaustedReason": null,
+      "upstreamRemaining": null,
+      "lastUpdatedAt": "2026-11-16T04:30:52Z"
+    },
+    "threatfox": {
+      "used": 8,
+      "limit": 2000,
+      "exhausted": false,
+      "exhaustedReason": null,
+      "upstreamRemaining": null,
+      "lastUpdatedAt": "2026-11-16T02:53:12Z"
+    },
+    "urlscan": {
+      "used": 14,
+      "limit": 1000,
+      "exhausted": false,
+      "exhaustedReason": null,
+      "upstreamRemaining": null,
+      "lastUpdatedAt": "2026-11-16T02:53:12Z"
+    }
+  }
+}
