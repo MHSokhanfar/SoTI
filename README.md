@@ -294,6 +294,21 @@ python main.py --remove-schedule <SCHEDULE_ID>
 
 All screenshots below were captured directly from the running SoTI Web Workbench (`http://localhost:3000`) at desktop viewport resolution (`1440×900`):
 
+### Demo Mode — SOC Threat Intelligence Workbench
+![SoTI Demo Mode Threat Intelligence Workbench](docs/screenshots/workbench.png)
+
+*Deterministic **Demo Mode** running 100% synthetic RFC 5737 / RFC 2606 / RFC 5398 indicators with unified enrichment verdicts, confidence scoring, and zero live API keys exposed.*
+
+### Demo Mode — Export & Reporting Toolbar (`CSV` / `PDF` / `Session Snapshot`)
+![SoTI Enrichment Report Export Toolbar](docs/screenshots/report-export.png)
+
+*Results export menu showing **Export CSV**, **Print / PDF**, **Session Snapshot**, and **Export Full Session** actions directly from the unified triage table.*
+
+### Demo Mode — Reports Dashboard & Verdict Distribution
+![SoTI Reports Dashboard Overview](docs/screenshots/reports-dashboard.png)
+
+*Executive **Reports** view summarizing synthetic KPI totals, live activity telemetry, verdict distribution, and one-click export controls.*
+
 ### Bulk Investigation CSV Upload & `Designated CSV Column` Extraction
 ![SoTI Bulk CSV Designated Column Extraction](docs/screenshots/investigate-csv-column-extraction.png)
 
